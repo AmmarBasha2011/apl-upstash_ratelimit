@@ -1,0 +1,20 @@
+{
+  "name": "upstash_ratelimit",
+  "package": "upstash-ratelimit",
+  "version": "1.0.0",
+  "title": "مكتبة upstash_ratelimit — مكتبة upstash_ratelimit للغة APL للغة APL",
+  "description": "مكتبة upstash_ratelimit للغة APL. كلمات عربية للغة APL تلف حزمة upstash_ratelimit.",
+  "entry": "upstash_ratelimit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "upstash-ratelimit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "upstash_ratelimit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-upstash_ratelimit"
+}
